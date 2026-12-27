@@ -1354,5 +1354,11 @@
     "rate": 949.2226,
     "source": "https://www.bcv.org.ve/",
     "fetched_at": "2026-12-26T00:55:02.764585+00:00"
+  },
+  {
+    "date": "2026-12-27",
+    "rate": 949.2226,
+    "source": "https://www.bcv.org.ve/",
+    "fetched_at": "2026-12-27T00:22:09.610634+00:00"
   }
 ]
